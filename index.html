@@ -1,273 +1,401 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>PDF Tools Online Gratis | Unisci, Dividi, Ruota e Modifica PDF</title>
+    <title>Strumenti PDF Gratis Online | Unisci, Dividi e Modifica PDF</title>
 
-    <!-- Canonical -->
-    <link rel="canonical" href="https://chicco-tool-pdf.github.io/pdf-tools/">
-
-    <!-- SEO Meta -->
     <meta name="description"
-          content="Strumenti PDF online gratuiti per unire, dividere, ruotare, rimuovere pagine e aggiungere watermark ai PDF direttamente dal browser. Nessuna registrazione richiesta e privacy totale.">
-
-    <meta name="keywords"
-          content="PDF, unisci PDF, dividi PDF, ruota PDF, watermark PDF, strumenti PDF online, merge PDF, split PDF">
+          content="Unisci, dividi, ruota e modifica PDF online gratis. Rimuovi pagine e aggiungi watermark direttamente dal browser, senza registrazione.">
 
     <meta name="author" content="Francesco">
 
-    <!-- OpenGraph -->
-    <meta property="og:title" content="PDF Tools Online Gratis">
-    <meta property="og:description"
-          content="Unisci, dividi, ruota e modifica PDF online gratuitamente. Elaborazione locale e privacy totale.">
-    <meta property="og:url" content="https://chicco-tool-pdf.github.io/pdf-tools/">
+    <link rel="canonical"
+          href="https://chicco-tool-pdf.github.io/pdf-tools/">
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:title"
+          content="Strumenti PDF Gratis Online | PDF Tools">
+    <meta property="og:description"
+          content="Unisci, dividi, ruota e modifica PDF gratuitamente direttamente dal browser.">
+    <meta property="og:url"
+          content="https://chicco-tool-pdf.github.io/pdf-tools/">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="PDF Tools Online Gratis">
+    <meta name="twitter:title"
+          content="Strumenti PDF Gratis Online | PDF Tools">
     <meta name="twitter:description"
-          content="Strumenti PDF gratuiti e serverless per modificare PDF direttamente dal browser.">
+          content="Strumenti gratuiti per unire, dividere, ruotare e modificare documenti PDF online.">
 
-    <!-- Schema.org -->
+    <!-- Dati strutturati -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "PDF Tools",
       "url": "https://chicco-tool-pdf.github.io/pdf-tools/",
-      "description": "Strumenti PDF online per unire, dividere, ruotare e modificare PDF gratuitamente.",
-      "publisher": {
-        "@type": "Person",
-        "name": "Francesco"
-      }
+      "inLanguage": "it-IT",
+      "description": "Strumenti PDF gratuiti online per unire, dividere, ruotare e modificare documenti PDF."
     }
     </script>
 
+    <!-- Bootstrap -->
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
 
+    <!-- CSS personalizzato -->
     <link rel="stylesheet" href="css/style.css">
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
           rel="stylesheet">
+
 </head>
 
 <body class="bg-dark text-light">
 
-<div class="container py-5">
+<main class="container py-5">
 
-    <h1 class="text-center mb-3 fw-bold">
-        PDF Tools
-    </h1>
+    <!-- INTRODUZIONE -->
 
-    <p class="text-center mb-5 text-secondary">
-        Strumenti PDF completamente serverless. Privacy totale.
-    </p>
+    <header class="text-center mb-5">
 
-    <div class="row g-4">
+        <h1 class="mb-3 fw-bold">
+            Strumenti PDF Online Gratuiti
+        </h1>
 
-        <div class="col-md-4">
-            <div class="tool-card p-4 rounded">
-                <h4 class="mb-2">Unisci PDF</h4>
-                <p class="text-secondary">
-                    Combina più PDF in un unico file.
-                </p>
-                <a href="tools/merge.html"
-                   class="btn btn-primary w-100 mt-2">Apri</a>
+        <p class="text-secondary">
+            Unisci, dividi, ruota e modifica i tuoi PDF gratuitamente,
+            direttamente dal browser.
+            Nessuna registrazione richiesta.
+        </p>
+
+    </header>
+
+    <!-- STRUMENTI PDF -->
+
+    <section aria-labelledby="strumenti-title">
+
+        <h2 id="strumenti-title" class="visually-hidden">
+            Strumenti disponibili per modificare PDF
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- UNISCI PDF -->
+
+            <div class="col-md-4">
+
+                <div class="tool-card p-4 rounded h-100">
+
+                    <h3 class="mb-2">
+                        Unisci PDF
+                    </h3>
+
+                    <p class="text-secondary">
+                        Combina più documenti PDF in un unico file,
+                        mantenendo l'ordine delle pagine.
+                    </p>
+
+                    <a href="tools/merge.html"
+                       class="btn btn-primary w-100 mt-2">
+                        Unisci PDF
+                    </a>
+
+                </div>
+
             </div>
+
+            <!-- DIVIDI PDF -->
+
+            <div class="col-md-4">
+
+                <div class="tool-card p-4 rounded h-100">
+
+                    <h3 class="mb-2">
+                        Dividi PDF
+                    </h3>
+
+                    <p class="text-secondary">
+                        Estrai pagine specifiche o separa un documento
+                        PDF in file più piccoli.
+                    </p>
+
+                    <a href="tools/split.html"
+                       class="btn btn-secondary w-100 mt-2">
+                        Dividi PDF
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- RUOTA PDF -->
+
+            <div class="col-md-4">
+
+                <div class="tool-card p-4 rounded h-100">
+
+                    <h3 class="mb-2">
+                        Ruota Pagine PDF
+                    </h3>
+
+                    <p class="text-secondary">
+                        Correggi l'orientamento delle pagine PDF
+                        ruotandole nella direzione desiderata.
+                    </p>
+
+                    <a href="tools/rotate.html"
+                       class="btn btn-warning w-100 mt-2">
+                        Ruota PDF
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- WATERMARK -->
+
+            <div class="col-md-4">
+
+                <div class="tool-card p-4 rounded h-100">
+
+                    <h3 class="mb-2">
+                        Aggiungi Watermark
+                    </h3>
+
+                    <p class="text-secondary">
+                        Inserisci filigrane con testo o immagini
+                        per personalizzare i tuoi documenti PDF.
+                    </p>
+
+                    <a href="tools/watermark.html"
+                       class="btn btn-info w-100 mt-2">
+                        Aggiungi Watermark
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- RIMUOVI PAGINE -->
+
+            <div class="col-md-4">
+
+                <div class="tool-card p-4 rounded h-100">
+
+                    <h3 class="mb-2">
+                        Rimuovi Pagine PDF
+                    </h3>
+
+                    <p class="text-secondary">
+                        Elimina pagine indesiderate dai documenti PDF
+                        e conserva soltanto quelle necessarie.
+                    </p>
+
+                    <a href="tools/remove-pages.html"
+                       class="btn btn-danger w-100 mt-2">
+                        Rimuovi Pagine
+                    </a>
+
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="col-md-4">
-            <div class="tool-card p-4 rounded">
-                <h4 class="mb-2">Dividi PDF</h4>
-                <p class="text-secondary">
-                    Estrai pagine o sezioni.
-                </p>
-                <a href="tools/split.html"
-                   class="btn btn-secondary w-100 mt-2">Apri</a>
-            </div>
-        </div>
+    </section>
 
-        <div class="col-md-4">
-            <div class="tool-card p-4 rounded">
-                <h4 class="mb-2">Ruota Pagine</h4>
-                <p class="text-secondary">
-                    Ruota singole pagine o l'intero documento.
-                </p>
-                <a href="tools/rotate.html"
-                   class="btn btn-warning w-100 mt-2">Apri</a>
-            </div>
-        </div>
+    <!-- CONTENUTI INFORMATIVI -->
 
-        <div class="col-md-4">
-            <div class="tool-card p-4 rounded">
-                <h4 class="mb-2">Watermark</h4>
-                <p class="text-secondary">
-                    Aggiungi testo o immagini.
-                </p>
-                <a href="tools/watermark.html"
-                   class="btn btn-info w-100 mt-2">Apri</a>
-            </div>
-        </div>
+    <section class="mt-5 pt-5 border-top"
+             aria-labelledby="informazioni-title">
 
-        <div class="col-md-4">
-            <div class="tool-card p-4 rounded">
-                <h4 class="mb-2">Rimuovi Pagine</h4>
-                <p class="text-secondary">
-                    Elimina pagine indesiderate.
-                </p>
-                <a href="tools/remove-pages.html"
-                   class="btn btn-danger w-100 mt-2">Apri</a>
-            </div>
-        </div>
-
-    </div>
-
-    <!-- SEO CONTENT -->
-
-    <section class="mt-5 pt-5 border-top">
-
-        <h2 class="mb-4">
-            Strumenti PDF Online Gratuiti e Sicuri
+        <h2 id="informazioni-title" class="mb-4">
+            Modificare PDF Online Gratis
         </h2>
 
         <p>
-            PDF Tools è una raccolta di strumenti online dedicati
-            alla gestione e modifica di documenti PDF. L'applicazione
-            consente di unire PDF, dividere documenti, ruotare pagine,
-            aggiungere watermark e rimuovere contenuti non necessari
-            direttamente dal browser senza installare software.
+            PDF Tools è una raccolta di strumenti gratuiti
+            per gestire e modificare documenti PDF online.
+
+            Puoi unire più documenti, dividere file PDF,
+            ruotare pagine, aggiungere filigrane e rimuovere
+            pagine indesiderate senza installare programmi.
         </p>
 
         <p>
-            Tutte le elaborazioni vengono eseguite localmente sul dispositivo
-            dell'utente. I file non vengono caricati su server esterni e non
-            vengono archiviati online. Questo approccio permette di mantenere
-            il pieno controllo sui propri documenti e protegge la privacy
-            durante qualsiasi operazione sui PDF.
+            Gli strumenti sono progettati per essere semplici
+            da utilizzare e consentono di eseguire le principali
+            operazioni sui documenti direttamente dal browser.
         </p>
 
-        <p>
-            Gli strumenti sono compatibili con i principali browser moderni
-            e possono essere utilizzati da computer, tablet e smartphone.
-            Non è richiesta alcuna registrazione, nessun abbonamento e non
-            sono previsti costi nascosti.
-        </p>
+        <!-- FUNZIONALITÀ -->
 
         <h2 class="mt-5 mb-4">
-            Funzionalità Disponibili
+            Cosa Puoi Fare con PDF Tools
         </h2>
 
-        <h3>Unisci PDF</h3>
+        <h3>
+            Unire più file PDF
+        </h3>
 
         <p>
-            Combina più file PDF in un unico documento mantenendo l'ordine
-            delle pagine desiderato. Perfetto per contratti, documentazione
-            tecnica, report e materiali didattici.
+            Con lo strumento
+            <a href="tools/merge.html">Unisci PDF</a>
+            puoi combinare diversi documenti in un unico file.
+
+            È utile per raccogliere contratti, relazioni,
+            documentazione tecnica o materiali didattici.
         </p>
 
-        <h3>Dividi PDF</h3>
+        <h3>
+            Dividere un documento PDF
+        </h3>
 
         <p>
-            Estrai pagine specifiche o separa grandi documenti PDF in file
-            più piccoli da condividere o archiviare.
+            Lo strumento
+            <a href="tools/split.html">Dividi PDF</a>
+            permette di estrarre pagine specifiche
+            e creare documenti più piccoli.
         </p>
 
-        <h3>Ruota Pagine PDF</h3>
+        <h3>
+            Ruotare le pagine di un PDF
+        </h3>
 
         <p>
-            Correggi rapidamente documenti acquisiti con orientamento errato
-            ruotando una o più pagine.
+            Con
+            <a href="tools/rotate.html">Ruota PDF</a>
+            puoi correggere l'orientamento delle pagine
+            di documenti acquisiti tramite scanner
+            o salvati nella direzione sbagliata.
         </p>
 
-        <h3>Aggiungi Watermark</h3>
+        <h3>
+            Aggiungere una filigrana
+        </h3>
 
         <p>
-            Inserisci testi o immagini personalizzate per identificare
-            documenti aziendali, bozze o copie di distribuzione.
+            Lo strumento
+            <a href="tools/watermark.html">Watermark PDF</a>
+            consente di aggiungere testo o immagini
+            ai documenti per identificarli o personalizzarli.
         </p>
 
-        <h3>Rimuovi Pagine</h3>
+        <h3>
+            Eliminare pagine da un PDF
+        </h3>
 
         <p>
-            Elimina facilmente pagine inutili o riservate da qualsiasi
-            documento PDF prima della condivisione.
+            Con
+            <a href="tools/remove-pages.html">Rimuovi Pagine PDF</a>
+            puoi eliminare le pagine che non desideri
+            mantenere nel documento finale.
         </p>
+
+        <!-- VANTAGGI -->
 
         <h2 class="mt-5 mb-4">
-            Perché Scegliere PDF Tools
+            Perché Utilizzare PDF Tools
         </h2>
 
         <ul>
-            <li>Completamente gratuito.</li>
+            <li>Strumenti PDF gratuiti.</li>
             <li>Nessuna registrazione richiesta.</li>
-            <li>Elaborazione locale dei documenti.</li>
-            <li>Massima tutela della privacy.</li>
-            <li>Nessun caricamento su server esterni.</li>
-            <li>Interfaccia intuitiva.</li>
-            <li>Compatibile con tutti i browser moderni.</li>
-            <li>Utilizzabile da desktop e dispositivi mobili.</li>
+            <li>Nessun programma da installare.</li>
+            <li>Utilizzo direttamente dal browser.</li>
+            <li>Interfaccia semplice e intuitiva.</li>
+            <li>Compatibilità con i principali browser moderni.</li>
+            <li>Utilizzabile da computer, tablet e smartphone.</li>
         </ul>
 
+        <!-- PRIVACY -->
+
         <h2 class="mt-5 mb-4">
-            Privacy e Sicurezza
+            Privacy e Gestione dei Documenti
         </h2>
 
         <p>
-            PDF Tools è stato progettato seguendo un approccio serverless.
-            I documenti vengono elaborati direttamente nel browser e restano
-            sul dispositivo dell'utente durante tutte le operazioni.
+            PDF Tools è progettato per elaborare i documenti
+            direttamente nel browser dell'utente.
+
+            Questo approccio consente di utilizzare gli strumenti
+            senza dover caricare i documenti su un server
+            dedicato all'elaborazione dei PDF.
         </p>
 
         <p>
-            Questo riduce i rischi associati al trasferimento di dati sensibili
-            e rende il servizio adatto anche per documenti contenenti
-            informazioni personali o professionali.
+            La gestione locale dei file offre un maggiore
+            controllo sui documenti utilizzati durante
+            le operazioni di modifica.
         </p>
+
+        <!-- FAQ -->
 
         <h2 class="mt-5 mb-4">
-            Domande Frequenti
+            Domande Frequenti sugli Strumenti PDF
         </h2>
 
-        <h3>I file vengono caricati online?</h3>
+        <h3>
+            PDF Tools è gratuito?
+        </h3>
 
         <p>
-            No. Tutte le operazioni vengono eseguite localmente nel browser.
+            Sì. Gli strumenti disponibili sul sito
+            possono essere utilizzati gratuitamente.
         </p>
 
-        <h3>Il servizio è gratuito?</h3>
+        <h3>
+            È necessario creare un account?
+        </h3>
 
         <p>
-            Sì. Tutti gli strumenti disponibili possono essere utilizzati
-            gratuitamente.
+            No. Puoi utilizzare gli strumenti
+            senza registrarti.
         </p>
 
-        <h3>È necessario registrarsi?</h3>
+        <h3>
+            Devo installare un programma?
+        </h3>
 
         <p>
-            No. Non è richiesto alcun account.
+            No. Gli strumenti funzionano direttamente
+            nel browser.
         </p>
 
-        <h3>Posso utilizzare il sito da smartphone?</h3>
+        <h3>
+            Posso utilizzare PDF Tools da smartphone?
+        </h3>
 
         <p>
-            Sì. PDF Tools è compatibile con smartphone e tablet moderni.
+            Il sito è progettato per adattarsi
+            anche agli schermi di smartphone e tablet.
         </p>
 
-        <h3>I documenti sono al sicuro?</h3>
+        <h3>
+            Quali operazioni posso eseguire sui PDF?
+        </h3>
 
         <p>
-            Sì. I file restano sul dispositivo dell'utente e non vengono
-            inviati a server esterni.
+            Puoi unire documenti, dividere file PDF,
+            ruotare pagine, aggiungere watermark
+            e rimuovere pagine indesiderate.
         </p>
 
     </section>
 
-</div>
+</main>
 
 </body>
 </html>
